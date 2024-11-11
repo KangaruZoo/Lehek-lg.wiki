@@ -1,1 +1,2 @@
 Tegemist on Itaalia restorani leheküljega, kus on võimalik vaadata menüüd, pilte toidust ning kontakteerumisinfo.
+Rühmatöö on edenenud sujuvalt, alguses otsustatud käitumisnormid on töötanud hästi ning ei vaja muudatusi ega lisandusi.
